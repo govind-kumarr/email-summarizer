@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+@theme {
+  --color-primary: #0D1164;
+  --color-secondary: #640D5F;
+  --color-tertiary: #EA2264;
+  --color-tertiary-m: #F78D60;
 }
